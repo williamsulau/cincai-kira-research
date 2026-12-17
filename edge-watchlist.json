@@ -2,6 +2,24 @@
   "updated": "2026-12-17",
   "entries": [
     {
+      "counter": "REVENUE",
+      "code": "0200",
+      "date": "2026-12-17",
+      "score": 11,
+      "edge": 78,
+      "stage": "Discovery",
+      "status": "CAUTION",
+      "price": "0.085 halted",
+      "priceDate": "2026-12-17",
+      "entry": "Unconfirmed; trading suspension requested and rights-issue status disputed; no entry trigger until written Bursa and company clarification",
+      "risk": "Unconfirmed; price gaps on resumption may invalidate historical chart references",
+      "catalyst": "Potential RM14.7m minimum to RM193.63m maximum rights-issue proceeds, but implementation status is disputed between the board and TA Securities",
+      "breaker": "Bursa directs termination; underwriter withdrawal leaves funding gap; legal claims; further dilution or alternative financing; continuing losses; negative operating cash flow; governance and disclosure-control failure",
+      "url": "https://theedgemalaysia.com/node/830235",
+      "tp": "Unconfirmed",
+      "note": "Research priority 11/100 (FA/earnings/cash flow 2; catalyst visibility 2; valuation 4; financial resilience 2; technical evidence 1). Qualitative, not backtested. Material correction to earlier 17 Dec report that the exercise had been scrapped. FY/period ended 30 Sep 2026 revenue RM218.90m, attributable loss RM11.99m, OCF -RM52.24m, cash RM33.06m and borrowings RM4.50m. The board says it did not authorise the adviser announcement; final status awaits written Bursa and company clarification on 18 Dec 2026."
+    },
+    {
       "counter": "WTS",
       "code": "0050",
       "date": "2026-12-17",
