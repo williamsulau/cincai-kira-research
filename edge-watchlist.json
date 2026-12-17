@@ -2,6 +2,24 @@
   "updated": "2026-12-17",
   "entries": [
     {
+      "counter": "WTS",
+      "code": "0050",
+      "date": "2026-12-17",
+      "score": 19,
+      "edge": 62,
+      "stage": "Discovery",
+      "status": "CAUTION",
+      "price": "0.155 close",
+      "priceDate": "2026-12-17",
+      "entry": "Unconfirmed; no reliable daily volume/VPA confirmation or validated trigger after the announcement",
+      "risk": "Unconfirmed; 52-week RM0.11 low is historical context only, not a validated stop",
+      "catalyst": "Malaysia-hosted AI token factory using Rafay software; potential token-based recurring usage model; follows Japan AI data-centre capacity leases",
+      "breaker": "No disclosed customers, contract value, revenue or margins; RM1.39b five-year Japan lease/O&M commitment versus RM109.9m market cap; funding gap; weak cash conversion; execution and utilisation risk",
+      "url": "https://theedgemalaysia.com/node/830222",
+      "tp": "Unconfirmed",
+      "note": "Research priority 19/100 (FA/earnings/cash flow 4; catalyst visibility 5; valuation 8; financial resilience 1; technical evidence 1). Qualitative, not backtested. Confirmed: WTS (0050), 1HFY2027 revenue RM200.07m and attributable PAT RM2.94m; cash RM11.69m at 30 Sep 2026. Public filing-based source reports 1H operating cash outflow RM56.8m. Management claims the token model is scalable; no customer adoption or realised earnings were disclosed. Edge quality 62/100 reflects a readable product explanation but limited independent verification and no commercial economics."
+    },
+    {
       "counter": "UWC",
       "code": "5292",
       "date": "2026-12-17",
