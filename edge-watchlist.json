@@ -2,6 +2,24 @@
   "updated": "2026-12-17",
   "entries": [
     {
+      "counter": "NESTLE",
+      "code": "4707",
+      "date": "2026-12-17",
+      "score": 77,
+      "edge": 90,
+      "stage": "Validation",
+      "status": "WATCH",
+      "price": "98.60 close",
+      "priceDate": "2026-12-17",
+      "entry": "Unconfirmed; monitor a daily close above historical RM102.20 resistance with volume above the 20-day average",
+      "risk": "No validated stop/invalidation after the transaction announcement",
+      "catalyst": "Signed RM1.8b ice-cream disposal; estimated RM5.04 special dividend and RM398.1m debt repayment; targeted completion 3Q2027",
+      "breaker": "Non-interested shareholder rejection; carve-out or completion delay; related-party valuation/governance concerns; retained earnings fail to offset lost ice-cream profit",
+      "url": "https://theedgemalaysia.com/node/830121",
+      "tp": "Unconfirmed",
+      "note": "Research priority 77/100 (FA/earnings/cash flow 23; catalyst visibility 22; valuation 15; financial resilience 12; technical evidence 5). Qualitative, not backtested. Daily data to 17 Dec 2026: close RM98.60, volume 267,700 or 1.54x prior 20-day average; no breakout/VPA confirmation."
+    },
+    {
       "counter": "TOPGLOV",
       "code": "7113",
       "date": "2026-12-17",
