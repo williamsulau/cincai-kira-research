@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "entries": [
+    {
+      "counter": "YINSON",
+      "code": "7293",
+      "date": "2026-12-18",
+      "score": 61,
+      "edge": 82,
+      "stage": "Validation",
+      "status": "CAUTION",
+      "price": "2.12 close",
+      "priceDate": "2026-12-17",
+      "entry": "Unconfirmed; no validated CK entry. Monitor only; a daily close above historical RM2.20 with volume above the 20-day average would improve price-volume confirmation, but the RM2.49 scheme cap and event risk limit normal breakout reward/risk",
+      "risk": "Historical RM1.95 20-day low is monitoring context, not a validated stop; scheme failure, delay or adverse covenant/approval outcome can gap price",
+      "catalyst": "RM2.49 privatisation scheme subject to approvals; FY2027 contribution from Agogo and FSO Lac Da Vang; US$20.8b backlog with 18.8-year weighted residual life; new contract wins needed to reduce RCPS negative carry",
+      "breaker": "Scheme rejection or material delay; bondholder waiver or competition-clearance failure; finance costs remain above charter-income growth; RCPS/perpetual distributions continue to absorb ordinary earnings; no new FPSO awards; operating cash flow fails to cover financing and capital needs",
+      "url": "https://theedgemalaysia.com/node/830267",
+      "tp": "Unconfirmed",
+      "note": "Research priority 61/100 (FA/earnings/cash flow 17; catalyst visibility 21; valuation 13; financial resilience 7; technical evidence 3). Qualitative, not backtested. The Edge reports RHB cut FY2027F/FY2028F/FY2029F earnings by 43%/31%/24% after higher Agogo refinancing costs. Confirmed 9MFY2027 operating cash flow was RM1.873b, but RM366m distributions to perpetual securities and RCPS holders exceeded RM363m group net profit, leaving a RM3m loss attributable to ordinary shareholders. Daily data to 17 Dec 2026: RM2.12 close, 1.706m volume or 0.48x 20-day average; price was near the 20-day average and below the 50-day average, with no VPA confirmation. The adjusted RM2.49 scheme price is a corporate-event reference, not a guaranteed target."
+    },
     {
       "counter": "REVENUE",
       "code": "0200",
