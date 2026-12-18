@@ -2,6 +2,24 @@
   "updated": "2026-12-18",
   "entries": [
     {
+      "counter": "IOIPG",
+      "code": "5249",
+      "date": "2026-12-18",
+      "score": 68,
+      "edge": 80,
+      "stage": "Validation",
+      "status": "WATCH",
+      "price": "2.56 close",
+      "priceDate": "2026-12-17",
+      "entry": "Unconfirmed; no validated CK entry. Daily close above historical RM2.82 20-day average with volume above the 20-day average would be an initial repair signal; stronger confirmation requires reclaiming historical RM3.02 20-day high",
+      "risk": "Historical RM2.48 252-day low is an invalidation reference only, not a validated stop; leverage, interest-rate and transaction risks can cause gaps",
+      "catalyst": "Completed IOIPG Malaysia REIT listing raised about RM2b for sponsor debt repayment, capex and acquisitions; Q1 FY2027 recurring-income contribution reached 57%; RM2.46b unbilled sales; potential Singapore private REIT and SGX secondary listing remain proposals, not completed catalysts",
+      "breaker": "Net gearing stays elevated or rises above 1.20x; interest coverage weakens from 2.57x; RM2b REIT proceeds fail to reduce debt; Singapore occupancy or rents soften; property-development margin and sales continue to decline; proposed private REIT or SGX listing is not approved; operating cash flow fails to cover interest and capital needs",
+      "url": "https://theedgemalaysia.com/node/830272",
+      "tp": "Unconfirmed",
+      "note": "Research priority 68/100 (FA/earnings/cash flow 22; catalyst visibility 21; valuation 16; financial resilience 7; technical evidence 2). Qualitative, not backtested. Confirmed Q1 FY2027 revenue RM1.126b (+16%), gross profit RM619.3m (+27%), underlying PATAMI RM220m (+36%), net operating cash inflow RM146.9m, borrowings RM33.1b, net gearing 1.20x and interest coverage 2.57x. Reported PATAMI RM609.5m included a one-off deferred-tax reversal linked to the REIT; property-development revenue fell 6% and operating margin eased to 25% from 30%. Article valuation is approximately 0.55x RM4.64 NTA and HLIB's RM5.20 target is an analyst estimate, not issuer guidance. Daily data to 17 Dec 2026: RM2.56 close, 1.601m volume or 0.74x 20-day average; price was below RM2.82 20-day and RM3.03 50-day averages, about 44.6% below the RM4.62 252-day high, with no Wyckoff/VPA confirmation."
+    },
+    {
       "counter": "YINSON",
       "code": "7293",
       "date": "2026-12-18",
