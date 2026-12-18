@@ -2,6 +2,24 @@
   "updated": "2026-12-18",
   "entries": [
     {
+      "counter": "ZETRIX",
+      "code": "0138",
+      "date": "2026-12-18",
+      "score": 11,
+      "edge": 88,
+      "stage": "Confirmation",
+      "status": "CAUTION",
+      "price": "0.035 close",
+      "priceDate": "2026-12-18",
+      "entry": "Unconfirmed; no long entry. Re-underwrite only after the Dec 21 court hearing, sukuk-holder resolution, settlement of overdue sukuk/dividends and evidence that liquidity is stabilising; price action alone is insufficient",
+      "risk": "No reliable stop can contain court, creditor, suspension or restructuring gap risk; RM0.035 is the period low and current close, not a validated support",
+      "catalyst": "Confirmed: Pacific Trustees applied to intervene in Bursa's unpaid-dividend suit; court has not ruled on the application and the hearing was advanced to 21 Dec 2026. Any court order, sukuk-holder decision or funded settlement is event-stage, not realised recovery",
+      "breaker": "Court compels payment without adequate liquidity; trustee intervention leads to acceleration or dissolution of the RM2b sukuk programme; further sukuk default; failure to remit RM314m to JPJ; RM353.13m tax claim crystallises; quarterly transaction volume and PAT continue falling; development-cost spending remains above operating cash generation; further dilution, suspension or restructuring",
+      "url": "https://theedgemalaysia.com/node/830374",
+      "tp": "Unconfirmed",
+      "note": "Research priority 11/100 (FA/earnings/cash flow 3; catalyst visibility 4; valuation 1; financial resilience 0; technical evidence 3). Qualitative, not backtested. New versus known: sukuk trustee involvement links creditor protection to Bursa's separate dividend-enforcement suit; the grounds are undisclosed and the court has not allowed intervention. Already known: RM105.2m dividends unpaid across 50 CDS accounts, RM25m and RM2.87m sukuk payment defaults, inability to repay RM2.16b if the programme is dissolved, JPJ remittance and tax disputes. 9M2026 revenue RM1.074b (+13.1%), PAT RM684.9m (+14.1%), EBITDA RM914.5m and OCF RM1.325b; however Q3 revenue fell 23.6% YoY and PAT fell 34.1%, cash fell to RM194.1m, borrowings rose to RM2.204b, current liabilities exceeded current assets by RM0.935m, and RM2.137b was paid for development costs. Daily TradingView data to 18 Dec 2026: close RM0.035 (-12.5%), volume 248.9m versus 77-session average 305.6m; price fell 80.6% from the 1 Sep open and 95.7% YTD per The Edge. This is markdown/distribution evidence, not accumulation; no support, entry, SL or TP is reliable."
+    },
+    {
       "counter": "ICTZONE",
       "code": "0358",
       "date": "2026-12-18",
