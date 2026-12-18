@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entries": [
+    {
+      "counter": "CHINWEL",
+      "code": "5007",
+      "date": "2026-12-18",
+      "score": 59,
+      "edge": 83,
+      "stage": "Discovery",
+      "status": "WATCH",
+      "price": "0.745 close",
+      "priceDate": "2026-12-18",
+      "entry": "Unconfirmed; no validated CK entry. Because liquidity is thin, require a daily close above historical RM0.78 recent resistance with materially higher volume and a successful retest before treating price action as confirmation",
+      "risk": "Historical RM0.74 recent support and RM0.70 secondary range reference are indicative only, not validated stops; zero-volume sessions and event gaps reduce technical reliability",
+      "catalyst": "Management claim: US threaded-rod sales nearly tripled since Jun 2026 versus earlier 2026 on AI-facility demand. Confirmed current facts: North America Q1 revenue RM22.89m versus RM13.42m; DIY fasteners are at small trial-order stage only; verified CBAM emissions data is targeted by Sep 2027 and may fall outside FY2027",
+      "breaker": "US threaded-rod demand fades before converting into sustained revenue and margin growth; Europe remains weak; CBAM compliance costs or verified emissions fail to restore competitiveness; DIY trial does not become orders; property-disposal gains mask operating weakness; operating cash flow continues to lag PAT; FX losses or borrowings rise",
+      "url": "https://theedgemalaysia.com/node/830383",
+      "tp": "Unconfirmed",
+      "note": "Research priority 59/100 (FA/earnings/cash flow 15; catalyst visibility 15; valuation 12; risk/financial resilience 13; technical evidence 4). Qualitative, not backtested. Edge quality 83/100: a substantive management interview with segment, geography, CBAM and trial-order detail, but no disclosed order book or customer economics. Q1FY2027 revenue RM84.866m (-13.3%), PAT RM3.536m (-30.9%), PAT margin 4.17%, OCF RM1.17m and cash RM92.09m; borrowings RM10.76m leave net cash. Fastener PBT RM5.23m included a RM1.93m property-disposal gain. At RM0.745 and NAV/share RM2.15, P/B is about 0.35x; trailing P/E is not meaningful after FY2026 loss, while annualising Q1 EPS gives an indicative 14.9x that is distorted by the disposal gain and is not a consensus forward estimate. Daily TradingView data 1 Jun-18 Dec 2026: close up 11.2% from the first open, below the RM0.86 six-month high; 18 Dec volume 97,600 versus six-month average 67,924 but below the rolling 20-day average distorted by blocky sessions. No Wyckoff/VPA confirmation."
+    },
+    {
+      "counter": "SUNVIEW",
+      "code": "0262",
+      "date": "2026-12-18",
+      "score": 48,
+      "edge": 79,
+      "stage": "Discovery",
+      "status": "WAIT",
+      "price": "0.430 close",
+      "priceDate": "2026-12-18",
+      "entry": "Unconfirmed; no validated CK entry. Monitor only for a daily close above historical RM0.45 six-month resistance on volume above the rolling 20-day average, followed by a successful retest; the collaboration announcement is not an award or order-book addition",
+      "risk": "Historical RM0.415-RM0.420 recent range support and RM0.400 secondary reference are indicative only, not validated stops; project, funding, approval and execution news can create gaps",
+      "catalyst": "Confirmed: collaboration/framework agreements and a non-binding Crewstone letter support an indicative target of up to 1GW solar and 500MW/2,000MWh BESS under CRESS, with collaborations expected to be effected by 1Q2027 subject to negotiations, approvals and conditions. No project award, off-taker or firm RM1b funding is secured",
+      "breaker": "No definitive funding, land access, off-takers, CRESS approvals or project awards; targeted capacity fails to enter order book; RM605.2m unbilled order book converts slowly or at weak margins; PAT margin remains below 6%; operating cash flow and balance-sheet capacity fail to support large projects; dilution or asset sales become recurring funding sources",
+      "url": "https://theedgemalaysia.com/node/830380",
+      "tp": "Unconfirmed",
+      "note": "Research priority 48/100 (FA/earnings/cash flow 10; catalyst visibility 14; valuation 9; risk/financial resilience 9; technical evidence 6). Qualitative, not backtested. Edge quality 79/100: useful partner map, capacity targets, funding caveats and timing, but the underlying announcements remain preliminary. Period ended 30 Sep 2026 revenue RM385.483m, gross profit RM57.607m (14.94%) and PAT RM3.086m (0.80%); comparable YoY growth, EBITDA, operating cash flow and net gearing remain decision gaps. Unbilled order book was reported at RM605.2m, down from RM746.4m at Jun 2026. At RM0.43 and RM268.5m article-time market value, valuation cannot be supported by current PAT without assuming major conversion. Daily TradingView data 1 Jun-18 Dec 2026: close rose 16.2% from RM0.37, six-month high RM0.45; 18 Dec volume 10.42m versus six-month average 9.56m but below the recent rolling 20-day average, so no breakout or Wyckoff/VPA confirmation."
+    },
     {
       "counter": "ZETRIX",
       "code": "0138",
