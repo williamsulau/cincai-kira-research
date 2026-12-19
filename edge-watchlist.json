@@ -2,6 +2,24 @@
   "updated": "2026-12-19",
   "entries": [
     {
+      "counter": "HIBISCS",
+      "code": "5199",
+      "date": "2026-12-19",
+      "score": 76,
+      "edge": 80,
+      "stage": "Validation",
+      "status": "WATCH",
+      "price": "1.810 close",
+      "priceDate": "2026-12-18",
+      "entry": "Unconfirmed; no validated CK entry. On a daily timeframe, a close above the historical RM1.95-RM1.97 announcement high with volume above the recent average, followed by a successful retest, would improve confirmation; the Edge feature is not a buy signal",
+      "risk": "Historical RM1.80-RM1.82 post-spike area is context only, not a validated stop. Oil-price, acquisition, completion, CRPS conversion and gap risks can invalidate chart references",
+      "catalyst": "Confirmed: RM737.43m subscription agreements signed 14 Dec 2026 and a proposed 50:50 Brunei JV with potential combined equity funding of RM1.47486b. Completion, the definitive JVA and any asset acquisition remain pending; funds are prioritised for Brunei for 12 months before board-approved deployment elsewhere",
+      "breaker": "Transaction or JVA does not complete; no value-accretive assets are secured; acquisition returns fail to exceed the 7.5% CRPS preference and capital cost; dilution reaches 25% without commensurate per-share cash-flow growth; production/offtake guidance weakens; oil prices or operating cash flow fall materially; net debt re-expands",
+      "url": "https://theedgemalaysia.com/node/830394",
+      "tp": "Unconfirmed — no validated entry/stop, so 2R/3R targets are omitted",
+      "note": "Material strategic-framing update to The Edge's 14 Dec transaction coverage; the public page is a teaser and the full Weekly cover story was inaccessible/paywalled. Research priority 76/100 (FA/earnings/cash flow 25; catalyst visibility 19; valuation 15; risk/financial resilience 12; technical evidence 5). Qualitative, not backtested. FY2026 revenue RM2.342b, EBITDA about RM1.1b (about 47.0% margin), attributable PAT RM361.3m (15.4% margin), adjusted OCF RM859m, cash/bank RM869m and net debt RM72m. Q1FY2027 revenue RM795.2m, EBITDA RM396.1m (49.8%) and PAT RM101.1m (12.7%); sales volume rose 32% YoY, but FY2027 offtake guidance was reduced to 10.2-10.5MMboe due to Teal West and entitlement timing. HLIB's 16 Dec estimates place the shares at about 5x FY2027 P/E and the RM3 subscription at 1.8x implied EV/EBITDA versus a cited 2.9x peer average; these are analyst estimates, not issuer guidance. Daily data 14-18 Dec 2026: close rose 8.4% from RM1.67 to RM1.81; 15 Dec volume jumped to 10.58m from 2.03m as price closed RM1.95, then price retraced 7.2% on lower volume. This is event-driven demand with incomplete follow-through, not confirmed Wyckoff accumulation."
+    },
+    {
       "counter": "CHINWEL",
       "code": "5007",
       "date": "2026-12-18",
