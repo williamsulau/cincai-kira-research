@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "entries": [
+    {
+      "counter": "Sunway Construction Group Berhad",
+      "code": "5263",
+      "date": "2026-12-21",
+      "score": 68,
+      "edge": 82,
+      "stage": "Validation",
+      "status": "CAUTION",
+      "price": "RM6.26 (article-time intraday price)",
+      "priceDate": "2026-12-21",
+      "entry": "Unconfirmed. Daily chart: reassess only on a close above historical RM6.70-RM6.93 with volume above the recent 20-session average of about 4.8m shares and follow-through; no confirmed Wyckoff/VPA accumulation.",
+      "risk": "2027 data-centre replenishment and follow-on phases may slow; 76% of order book and 92% of 2026 wins are data-centre related. Customer, regulation, power-grid, execution and cash-conversion risks.",
+      "catalyst": "RM12.45b order book supports FY2027 earnings; next proof is 2027 follow-on DC awards, tender-book stabilisation above RM15.7b, diversification beyond DC and sustained margins/cash conversion.",
+      "breaker": "Tender book and DC MW under tender keep falling; follow-on awards slip or cancel; margins normalise sharply; receivables or OCF deteriorate; net cash erodes. Indicative chart invalidation: break below historical RM6.11-RM6.12.",
+      "url": "https://theedgemalaysia.com/node/830494",
+      "tp": "Unconfirmed; no 2R/3R target without a validated entry and stop. BIMB TP RM7.35 is a broker valuation, not a CK target.",
+      "note": "Edge Stock Focus dated 2026-12-21. New versus known: issuer had already disclosed RM12.45b order book, 76% DC, RM9.8b 2026 wins and RM15.7b active tenders; BIMB newly reframed this as 2027 replenishment risk, cut its forward P/E basis to 16.6x from 24x, downgraded Hold from Buy and reduced TP to RM7.35 from RM10.63 while keeping earnings forecasts. P3 68/100 (FA 24/30; catalyst 16/25; valuation 12/20; resilience 13/15; technical 3/10), qualitative and not backtested. Edge quality 82/100. Price history through 2026-12-18: RM6.46 close, down 22.7% from 10 Nov peak RM8.36; Dec18 volume 2.10m versus about 4.80m 20-session average. Article-time price RM6.26; current-day volume unavailable. Confirmed facts, broker estimates and interpretation are kept separate. The article contains an apparent FY2028 year-label inconsistency; treat timing cautiously."
+    },
     {
       "counter": "HIBISCS",
       "code": "5199",
