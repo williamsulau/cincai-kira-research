@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "entries": [
+    {
+      "counter": "ETA Group Berhad",
+      "code": "9946",
+      "date": "2026-12-24",
+      "score": 56,
+      "edge": 79,
+      "stage": "Validation",
+      "status": "CAUTION",
+      "price": "RM0.090 close, as reported by The Edge",
+      "priceDate": "2026-12-24",
+      "entry": "Unconfirmed on daily timeframe. Require sustained price-volume follow-through and evidence of collections or unrelated wins before reassessing; no validated trigger or stop.",
+      "risk": "Thin estimated project spread; controlling shareholder is customer and subcontractor group. Related-party transaction tally includes both directions; 9M operating cash flow relied on working-capital release.",
+      "catalyst": "Three signed Kapar head contracts totaling RM175.93m with RM167.55m subcontracted back to a controlling-shareholder subsidiary. Two projects run 24 months from signing, one 24 months from plan approval. Implied RM8.38m gross spread is an estimate, not earned profit or cash.",
+      "breaker": "Late related-party collections, cost overruns eroding the 4.76% estimated spread, delayed building plan approval, or no unrelated awards as execution progresses.",
+      "url": "https://theedgemalaysia.com/node/831007",
+      "tp": "Unconfirmed; no reliable entry and stop for 2R/3R.",
+      "note": "24 Dec 2026: Edge reconciles September RM66.69m head contracts with December awards and RM473.69m gross two-way related-party tally vs RM70m estimate; no double counting as revenue. 9M FY26 revenue RM85.28m, PATAMI RM1.99m, OCF RM37.50m with RM46.74m receivables release. P4 qualitative: FA 15/30, catalyst 20/25, valuation 10/20, resilience 8/15, technical 3/10; not backtested."
+    },
     {
       "counter": "Matrix Concepts Holdings Berhad",
       "code": "5236",
