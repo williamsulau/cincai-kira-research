@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "entries": [
+    {
+      "counter": "NEXGRAM",
+      "code": "0096",
+      "date": "2026-12-28",
+      "score": 40,
+      "edge": 79,
+      "stage": "Confirmation",
+      "status": "CAUTION",
+      "price": "RM0.030 (28 Dec late Edge report and Bursa-filing mirror; indicative close)",
+      "priceDate": "2026-12-28",
+      "entry": "Unconfirmed (daily); monitor AGM disclosures, reconciled end-of-day prices and sustained liquidity. No validated entry or stop.",
+      "risk": "Chair's position on board contested; separate director and audit committee appointment announced in error and vacated. Parent going-concern uncertainty and FY26 group operating cash outflow.",
+      "catalyst": "Bursa filing confirms chair redesignation effective 28 Dec despite proposed removal at 21 Jan 2027 AGM. Validity of requisition and voting outcome unconfirmed.",
+      "breaker": "Further governance or reporting errors; missed parent debt settlement or continued operating cash burn; no binding funding for proposed data centre.",
+      "url": "https://theedgemalaysia.com/node/831214",
+      "tp": "Unconfirmed",
+      "note": "2026-12-29: P4 qualitative research priority, not backtested (FA 9/30, catalyst 10/25, valuation 11/20, resilience 6/15, technical 4/10). Later coverage and filing mirror indicate RM0.030 versus earlier RM0.035 quoted for 28 Dec (see 831192). FY26 reported trailing P/E about 14x at RM29.33m market cap; distorted by RM20.60m noncash fair-value gain."
+    },
     {
       "counter": "HEKTAR",
       "code": "5121",
