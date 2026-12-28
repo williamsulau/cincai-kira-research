@@ -2,6 +2,24 @@
   "updated": "2026-12-28",
   "entries": [
     {
+      "counter": "NEXGRAM",
+      "code": "0096",
+      "date": "2026-12-28",
+      "score": 43,
+      "edge": 74,
+      "stage": "Confirmation",
+      "status": "CAUTION",
+      "price": "RM0.035 (28 Dec daily close)",
+      "priceDate": "2026-12-28",
+      "entry": "Unconfirmed. Daily monitoring only; wait for verified financing and consistent liquidity. No technical entry or stop assigned.",
+      "risk": "FY26 operating outflow RM3.52m and RM20.60m non-cash investment-property gain; auditor flagged parent-only going-concern uncertainty and RM13.77m working capital deficit.",
+      "catalyst": "28 Dec Bursa filing confirmed termination of June MOU to seek up to RM250m for Cyberjaya AI data centre. Not committed capital; no replacement financing or construction start verified.",
+      "breaker": "Missed parent debt settlement, no funded project plan, or continued operating cash outflow. Watch for definitive financing, funded milestones and tenant contracts.",
+      "url": "https://theedgemalaysia.com/node/831192",
+      "tp": "Unconfirmed",
+      "note": "2026-12-28: P4 qualitative, not backtested (FA 10/30, catalyst 9/25, valuation 12/20, resilience 7/15, technical 5/10). ~16.3x audited FY26 attributable earnings at ~RM34.2m equity value, distorted by fair-value gain. Thin trade; 24 Dec 1.82m shares, 28 Dec data vendor reports 30k."
+    },
+    {
       "counter": "HEKTAR",
       "code": "5121",
       "date": "2026-12-28",
