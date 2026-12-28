@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "entries": [
+    {
+      "counter": "YTLPOWR",
+      "code": "6742",
+      "date": "2026-12-28",
+      "score": 66,
+      "edge": 72,
+      "stage": "Validation",
+      "status": "CAUTION",
+      "price": "RM3.45 (daily close)",
+      "priceDate": "2026-12-24",
+      "entry": "Unconfirmed. Daily: watch a close above historical RM3.60 on volume above its recent average, then a hold; not a CK entry.",
+      "risk": "UK enforcement and potential recurring remediation; RM41.75bn borrowings vs RM8.85bn cash and bank balances including deposits; quarterly operating cash RM283.5m vs RM1.66bn PPE purchases.",
+      "catalyst": "UK Environment Agency confirmed prosecution decision 22 Dec; hearing, outcome and provision not verified. TA's 28 Dec illustrative RM480m fine implies about 25% FY27F PAT impact; not an imposed fine or management estimate.",
+      "breaker": "Adverse ruling with material recurring remediation or wider enforcement, worsening funding/cash conversion, or a daily break below historical RM3.26.",
+      "url": "https://theedgemalaysia.com/node/831105",
+      "tp": "Unconfirmed",
+      "note": "2026-12-28: P3 qualitative (FA 19/30; catalyst 17/25; valuation 13/20; resilience 10/15; technical 7/10), not backtested. ~19.2x trailing using 24 Dec close and ~RM0.18 TTM EPS. No confirmed setup. Official enforcement: https://www.gov.uk/government/news/environment-agency-to-prosecute-wessex-water-as-largest-ever-sewage-investigation-enters-final-phase"
+    },
     {
       "counter": "ETA Group Berhad",
       "code": "9946",
