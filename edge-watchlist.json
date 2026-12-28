@@ -2,6 +2,24 @@
   "updated": "2026-12-28",
   "entries": [
     {
+      "counter": "HEKTAR",
+      "code": "5121",
+      "date": "2026-12-28",
+      "score": 57,
+      "edge": 88,
+      "stage": "Discovery",
+      "status": "CAUTION",
+      "price": "RM0.495 (24 Dec daily close, historical; alternate feed RM0.500)",
+      "priceDate": "2026-12-24",
+      "entry": "Unconfirmed. Daily monitoring only until trustee response, verified lease receipts and consistent closing price/volume; no entry or stop assigned.",
+      "risk": "Contested ~RM1.71bn claim is not a judgment or quantified liability. Sep cash RM10.74m, bank debt RM671.16m; disputed lease and RM5.95m refundable deposit add uncertainty.",
+      "catalyst": "28 Dec online Edge Weekly report cites a letter from holders of 25.5% seeking independent review, separate trustee counsel and safeguards. Request reported; review appointment and timetable unconfirmed.",
+      "breaker": "Adverse ruling or lease invalidation; material rental arrears, deposit non-recovery or cash outflows that threaten refinancing or distributions.",
+      "url": "https://theedgemalaysia.com/node/830538",
+      "tp": "Unconfirmed",
+      "note": "2026-12-28: P4 qualitative (FA 18/30, catalyst 14/25, valuation 12/20, resilience 8/15, technical 5/10), not backtested. RM0.495 is ~0.47x 30 Sep NAV RM1.0586, not an adjusted asset value. See 3 Dec material litigation filing GA1-03122026-00072."
+    },
+    {
       "counter": "MNHLDG",
       "code": "0245",
       "date": "2026-12-28",
