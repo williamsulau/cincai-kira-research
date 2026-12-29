@@ -2,6 +2,24 @@
   "updated": "2026-12-29",
   "entries": [
     {
+      "counter": "PCHEM",
+      "code": "5183",
+      "date": "2026-12-29",
+      "score": 62,
+      "edge": 86,
+      "stage": "Discovery",
+      "status": "CAUTION",
+      "price": "RM3.72 (28 Dec historical close)",
+      "priceDate": "2026-12-28",
+      "entry": "Unconfirmed (daily); monitor verified post-coverage price and volume and separate core spread recovery from litigation. No validated entry or stop.",
+      "risk": "Project delay, litigation, uncertain recoverability of spending and cyclical spread pressure. Disputed claims are not liabilities established by judgment.",
+      "catalyst": "Reuters reporting on The Edge cites court records showing no restart or replacement contractor identified; RM42.8m bank guarantee restrained. Next hearing reported 4 Jan 2027; no revised commissioning date.",
+      "breaker": "Adverse ruling or material impairment, no credible restart plan, or renewed core spread and cash-flow deterioration.",
+      "url": "https://theedgemalaysia.com/node/831328",
+      "tp": "Unconfirmed",
+      "note": "2026-12-29: P3 qualitative, not backtested (FA 19/30, catalyst 12/25, valuation 13/20, resilience 13/15, technical 5/10). About 0.84x September book. Positive nine-month operating cash flow, but Q3 EBITDA margin fell sequentially."
+    },
+    {
       "counter": "MBSB",
       "code": "1171",
       "date": "2026-12-29",
