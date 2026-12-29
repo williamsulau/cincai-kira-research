@@ -2,6 +2,24 @@
   "updated": "2026-12-29",
   "entries": [
     {
+      "counter": "YEWLEE",
+      "code": "0248",
+      "date": "2026-12-29",
+      "score": 48,
+      "edge": 77,
+      "stage": "Discovery",
+      "status": "CAUTION",
+      "price": "RM0.135 (29 Dec historical daily close before article)",
+      "priceDate": "2026-12-29",
+      "entry": "Unconfirmed (daily); monitor stabilisation in price and volume and improved operating cash, no validated entry or stop.",
+      "risk": "Extreme recent volatility, weaker quarterly margins, thin operating cash against market value; private shareholder purchase is not fresh company funding.",
+      "catalyst": "29 Dec filing disclosed a new 6.371% substantial shareholder after a 13.94m-share acquisition on 24 Dec. No operating catalyst or corporate deal announced.",
+      "breaker": "Renewed high-volume breakdown or deterioration in cash generation, margins or disclosure quality.",
+      "url": "https://theedgemalaysia.com/node/831359",
+      "tp": "Unconfirmed",
+      "note": "2026-12-29: P4 qualitative, not backtested (FA 13/30; catalyst 9/25; valuation 12/20; resilience 11/15; technical 3/10). ~0.93x September book, before later share issuance; Sep quarter attributable profit fell to RM126k. 29 Dec volume ~19.38m."
+    },
+    {
       "counter": "KMLOONG",
       "code": "5027",
       "date": "2026-12-29",
