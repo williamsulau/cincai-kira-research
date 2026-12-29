@@ -2,6 +2,24 @@
   "updated": "2026-12-29",
   "entries": [
     {
+      "counter": "MBSB",
+      "code": "1171",
+      "date": "2026-12-29",
+      "score": 59,
+      "edge": 85,
+      "stage": "Validation",
+      "status": "CAUTION",
+      "price": "RM0.485 (28 Dec historical close)",
+      "priceDate": "2026-12-28",
+      "entry": "Unconfirmed (daily). Monitor sustained closes above the historical RM0.500 swing with stronger volume and improving bank metrics; entry and stop not validated.",
+      "risk": "Legacy personal financing depresses profit margin; funding costs, high impaired financing and provisions may sustain discount to book.",
+      "catalyst": "Edge Weekly links legacy financing runoff to subdued margins. Management says legacy share fell from about 20% to 10% and expects 12–18 months to work through much of the rest; no realised turnaround yet.",
+      "breaker": "Net profit margin falls below FY26 guidance, credit costs rise materially from Q3 52bp, or legacy runoff fails to translate into higher recurring earnings.",
+      "url": "https://theedgemalaysia.com/node/830541",
+      "tp": "Unconfirmed",
+      "note": "2026-12-29 online (Edge Weekly 21–27 Dec). P4 qualitative, not backtested (FA 15/30, catalyst 13/25, valuation 15/20, resilience 11/15, technical 5/10). ~0.42x September NAV. Q3 PAT fell 42.1% YoY; CET1 16.375%; 28 Dec volume 1.36m."
+    },
+    {
       "counter": "IGBCR",
       "code": "5299",
       "date": "2026-12-29",
