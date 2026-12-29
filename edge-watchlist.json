@@ -2,6 +2,24 @@
   "updated": "2026-12-29",
   "entries": [
     {
+      "counter": "KMLOONG",
+      "code": "5027",
+      "date": "2026-12-29",
+      "score": 67,
+      "edge": 73,
+      "stage": "Confirmation",
+      "status": "CAUTION",
+      "price": "RM2.45 (29 Dec historical daily close before article)",
+      "priceDate": "2026-12-29",
+      "entry": "Unconfirmed (daily); verify inventory clearance and sustained stronger volume before reassessing; no validated entry or stop.",
+      "risk": "FY2027 crop target cut; slower CPO deliveries and higher inventory. Special dividend not recurring guidance.",
+      "catalyst": "October-quarter attributable profit up 21.4% and milling profit up 54%; management cut FY2027 FFB target to 305,000 tonnes, 8% below FY2026. Three-sen special dividend declared.",
+      "breaker": "Further crop downgrade, continued CPO inventory buildup or weaker cash conversion and milling margins.",
+      "url": "https://theedgemalaysia.com/node/831355",
+      "tp": "Unconfirmed",
+      "note": "2026-12-29: P3 qualitative, not backtested (FA 23/30; catalyst 16/25; valuation 12/20; resilience 12/15; technical 4/10). ~2.43x October book. Daily close RM2.45 on 37,900 shares before publication."
+    },
+    {
       "counter": "NEXGRAM",
       "code": "0096",
       "date": "2026-12-29",
