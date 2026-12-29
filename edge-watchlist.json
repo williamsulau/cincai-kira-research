@@ -2,6 +2,24 @@
   "updated": "2026-12-29",
   "entries": [
     {
+      "counter": "IGBCR",
+      "code": "5299",
+      "date": "2026-12-29",
+      "score": 70,
+      "edge": 79,
+      "stage": "Validation",
+      "status": "WATCH",
+      "price": "RM0.600 (28 Dec historical daily close)",
+      "priceDate": "2026-12-28",
+      "entry": "Unconfirmed; daily. Check leasing and cash conversion and wait for a sustained move with meaningful volume; no validated entry or stop.",
+      "risk": "Mid Valley City concentration (about 72% of NPI per RHB), office supply, expiry risk and weaker operating cash flow.",
+      "catalyst": "29 Dec Edge coverage of RHB management discussion: reported tight Mid Valley City availability ahead of about 28% lease expiry in 2027; projected 9.5% FY27 yield at RM0.60 is a broker forecast, not declared.",
+      "breaker": "Negative rent reversions, falling Mid Valley occupancy or cash flow and distributions failing to follow NPI growth.",
+      "url": "https://theedgemalaysia.com/node/831267",
+      "tp": "Unconfirmed",
+      "note": "2026-12-29: P2 qualitative, not backtested (FA/cash 23/30, catalyst 18/25, valuation 16/20, resilience 10/15, technical 3/10). ~0.63x September NAV. 9M26 cash from operations RM114.4m vs RM126.8m; 28 Dec turnover 6,100 units."
+    },
+    {
       "counter": "NEXGRAM",
       "code": "0096",
       "date": "2026-12-28",
