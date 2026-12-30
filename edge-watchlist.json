@@ -2,6 +2,24 @@
   "updated": "2026-12-30",
   "entries": [
     {
+      "counter": "BDB",
+      "code": "6173",
+      "date": "2026-12-30",
+      "score": 57,
+      "edge": 75,
+      "stage": "Confirmation",
+      "status": "CAUTION",
+      "price": "RM0.220 (29 Dec historical daily close)",
+      "priceDate": "2026-12-29",
+      "entry": "Unconfirmed daily setup; monitor quarry volumes, operating cash and sustained volume before reassessment. No validated entry or stop.",
+      "risk": "Lease preserves production capacity rather than securing orders. Thin earnings, negative operating cash flow and unverified lease economics.",
+      "catalyst": "Issuer statement via Bernama reports PKNK approval of 20-year lease for 89.822ha from Jan 2027 to Dec 2046. Management output forecast 500k tonnes/year; no guaranteed offtake.",
+      "breaker": "Lease or operating disruptions, production and sales below assumptions, or continued cash outflow despite road contract and quarry supply.",
+      "url": "https://theedgemalaysia.com/node/831481",
+      "tp": "Unconfirmed",
+      "note": "2026-12-30: P4 qualitative, not backtested (FA 13/30, catalyst 17/25, valuation 14/20, resilience 9/15, technical 4/10). ~0.14x September book, not asset realisation value. September-quarter revenue fell 55%; nine-month operating cash outflow RM9.23m."
+    },
+    {
       "counter": "KEYFIELD",
       "code": "5321",
       "date": "2026-12-30",
