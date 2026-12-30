@@ -2,6 +2,24 @@
   "updated": "2026-12-30",
   "entries": [
     {
+      "counter": "KEYFIELD",
+      "code": "5321",
+      "date": "2026-12-30",
+      "score": 64,
+      "edge": 88,
+      "stage": "Validation",
+      "status": "CAUTION",
+      "price": "RM1.35 (29 Dec historical daily close)",
+      "priceDate": "2026-12-29",
+      "entry": "Unconfirmed daily setup; look for dredger contract, improved operating cash flow and sustained volume. No validated entry or stop.",
+      "risk": "Dredger reactivation and volume-based execution risk; weaker YoY gross margin and negative nine-month operating cash flow despite disposal gains.",
+      "catalyst": "CEO interview narrows Karuna commercial service target to Q2 2027 and outlines possible cable-laying partnerships. Acquisition and reactivation were disclosed earlier; no new dredging contract confirmed.",
+      "breaker": "Reactivation delay or overrun, no profitable charter/work awards, persistent operating cash outflow or materially higher net gearing.",
+      "url": "https://theedgemalaysia.com/node/830647",
+      "tp": "Unconfirmed",
+      "note": "2026-12-30: P3 qualitative, not backtested (FA 19/30, catalyst 18/25, valuation 13/20, resilience 11/15, technical 3/10). Edge historical trailing P/E 8.01x at RM1.33 includes disposal gains. 29 Dec volume 1,000 shares."
+    },
+    {
       "counter": "MAGMA",
       "code": "7243",
       "date": "2026-12-30",
