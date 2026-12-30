@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "entries": [
+    {
+      "counter": "AVALAND",
+      "code": "5182",
+      "date": "2026-12-30",
+      "score": 66,
+      "edge": 78,
+      "stage": "Validation",
+      "status": "WATCH",
+      "price": "RM0.155 (29 Dec historical daily close)",
+      "priceDate": "2026-12-29",
+      "entry": "Unconfirmed daily setup; reassess after stronger take-up, collections and sustained price-volume confirmation. No validated entry or stop.",
+      "risk": "Slower new sales, reduced cash conversion and higher borrowings. Launch GDV is not sales or cash.",
+      "catalyst": "BIMB gives late-November take-up checkpoints and estimates RM270m more Q4 new sales to meet its FY26 forecast. Issuer already reported launches above its own target and RM897.2m September unbilled sales.",
+      "breaker": "Weak take-up or rising cancellations, delayed construction/collections, or further debt growth without improved operating cash flow.",
+      "url": "https://theedgemalaysia.com/node/831392",
+      "tp": "Unconfirmed",
+      "note": "2026-12-30: P3 qualitative (FA 19/30; catalyst 17/25; valuation 17/20; resilience 9/15; technical 4/10). Not backtested. ~2.8x BIMB FY26 estimated earnings, ~0.20x September book; no peer discount verified."
+    },
+    {
+      "counter": "KMLOONG",
+      "code": "5027",
+      "date": "2026-12-30",
+      "score": 66,
+      "edge": 77,
+      "stage": "Validation",
+      "status": "CAUTION",
+      "price": "RM2.45 (29 Dec historical daily close)",
+      "priceDate": "2026-12-29",
+      "entry": "Unconfirmed daily setup; require CPO inventory clearance and stronger sustained volume. No validated entry or stop.",
+      "risk": "Lower CPO price and crop guidance, higher inventory and delivery delays. Milling cushion is an analyst expectation.",
+      "catalyst": "Follow-up to 831355 adds lower FY2027 average CPO price guidance RM4,300–4,400/t vs RM4,500–4,800/t and nine-month split: milling profit +44.3%, plantation profit -11.6%.",
+      "breaker": "Further crop or CPO weakness, continued stock buildup or milling margins unable to offset plantation softness.",
+      "url": "https://theedgemalaysia.com/node/831394",
+      "tp": "Unconfirmed",
+      "note": "2026-12-30: P3 qualitative (FA 22/30; catalyst 16/25; valuation 12/20; resilience 12/15; technical 4/10), not backtested. ~2.43x October book; ~13.9x implied TA CY27 earnings at 29 Dec close."
+    },
     {
       "counter": "YEWLEE",
       "code": "0248",
@@ -35,7 +71,7 @@
       "breaker": "Further crop downgrade, continued CPO inventory buildup or weaker cash conversion and milling margins.",
       "url": "https://theedgemalaysia.com/node/831355",
       "tp": "Unconfirmed",
-      "note": "2026-12-29: P3 qualitative, not backtested (FA 23/30; catalyst 16/25; valuation 12/20; resilience 12/15; technical 4/10). ~2.43x October book. Daily close RM2.45 on 37,900 shares before publication."
+      "note": "2026-12-29: P3 qualitative, not backtested (FA 23/30; catalyst 16/25; valuation 12/20; resilience 12/15; technical 4/10). ~2.43x October book. Daily close RM2.45 on 37,900 shares before publication. 2026-12-30 follow-up 831394 adds lower CPO price guidance and the nine-month segment divergence."
     },
     {
       "counter": "NEXGRAM",
