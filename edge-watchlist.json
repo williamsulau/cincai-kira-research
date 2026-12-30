@@ -2,6 +2,24 @@
   "updated": "2026-12-30",
   "entries": [
     {
+      "counter": "PCHEM",
+      "code": "5183",
+      "date": "2026-12-30",
+      "score": 63,
+      "edge": 84,
+      "stage": "Discovery",
+      "status": "CAUTION",
+      "price": "RM3.63 historical daily close",
+      "priceDate": "2026-12-30",
+      "entry": "Daily setup unconfirmed. Wait for confirmed outage scope and restart timetable, and sustained reclaim of indicative RM3.76 on stronger volume; loss of RM3.60 recent daily low weakens stabilisation. No CK entry.",
+      "risk": "Reuters source-based timing, not issuer guidance. Longer unplanned outage, weaker O&D volumes and spreads or delayed restart could dilute recovery. GFM award evidence does not confirm full-scope shutdown.",
+      "catalyst": "Reuters reports likely three-month PRefChem overhaul from March 2027 including a 1.2m-tonne steam cracker. Earlier GFM filings indicated tentative March maintenance, not full scope or duration. PCG filings confirm earnings exposure to Pengerang operations. Separate from the recycling plant dispute.",
+      "breaker": "Confirmed duration/scope materially worse, delayed commissioning after maintenance, sustained lower O&D volumes or EBITDA margin, or weaker operating cash flow.",
+      "url": "https://theedgemalaysia.com/node/831470",
+      "tp": "Unconfirmed",
+      "note": "30 Dec 2026 qualitative P3, not backtested: FA 20/30, catalyst 15/25, valuation 13/20, resilience 12/15, technical 3/10. 3Q EBITDA margin 12.4% versus 16.7% in 2Q; 9M operating cash flow RM3.148b vs RM2.131b. 0.82x September book at 30 Dec close. Daily turnover 6.23m shares, not assignable to this report alone."
+    },
+    {
       "counter": "DPHARMA",
       "code": "7148",
       "date": "2026-12-30",
