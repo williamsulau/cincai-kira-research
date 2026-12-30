@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "entries": [
+    {
+      "counter": "MAYBANK",
+      "code": "1155",
+      "date": "2026-12-31",
+      "score": 68,
+      "edge": 82,
+      "stage": "Confirmation",
+      "status": "CAUTION",
+      "price": "RM10.26 historical 30 Dec quote at 16:59 MYT",
+      "priceDate": "2026-12-30",
+      "entry": "Daily setup Unconfirmed; no entry during unresolved service restoration. Reassess after confirmed restoration and a sustained daily close above the indicative RM10.32 prior high on reliable turnover. Close below indicative RM10.08 weakens the range.",
+      "risk": "Operational, regulatory and customer-confidence risk; disclosed transfers are not total incident costs. No verified consolidated earnings impact.",
+      "catalyst": "30 Dec MAS/CSA confirmed Singapore consumer web-banking incident was application-specific; customers reimbursed, fixes under further testing before restart.",
+      "breaker": "Repeat failure after restart, wider cross-channel or group exposure, material regulatory action, or disclosed costs meaningfully impairing earnings.",
+      "url": "https://theedgemalaysia.com/node/831533",
+      "tp": "Unconfirmed",
+      "note": "P3 qualitative (earnings/cash 23/30, catalyst visibility 15/25, valuation 12/20, resilience 13/15, technical 5/10). New regulator finding and restoration stage, not new loss figures. Indicative price/book ~1.41x September book; chart sources disagree on 30 Dec volume, so no VPA confirmation."
+    },
     {
       "counter": "INTA",
       "code": "0192",
