@@ -2,6 +2,24 @@
   "updated": "2026-12-30",
   "entries": [
     {
+      "counter": "MAGMA",
+      "code": "7243",
+      "date": "2026-12-30",
+      "score": 47,
+      "edge": 70,
+      "stage": "Confirmation",
+      "status": "CAUTION",
+      "price": "RM0.255 (29 Dec historical daily close)",
+      "priceDate": "2026-12-29",
+      "entry": "Unconfirmed daily setup; verify funding, deal completion and operating cash recovery before reassessing. No validated entry or stop.",
+      "risk": "Placement funding subject to availability, acquisition integration, recurring cash burn and September profit reliant on a disposal gain.",
+      "catalyst": "Board approved a change in use of up to RM27m on 29 Dec: RM15m from existing placement proceeds subject to availability and RM12m from an already completed stake disposal. Bakery acquisition remains proposed.",
+      "breaker": "Funding shortfall, failed acquisition, continued operating cash outflow or no improvement in recurring earnings after deployment.",
+      "url": "https://theedgemalaysia.com/node/831443",
+      "tp": "Unconfirmed",
+      "note": "2026-12-30: P4 qualitative, not backtested (FA 11/30; catalyst 14/25; valuation 8/20; resilience 10/15; technical 4/10). ~2.60x September book, before subsequent capital changes. Nine-month operating cash outflow RM29.92m."
+    },
+    {
       "counter": "AVALAND",
       "code": "5182",
       "date": "2026-12-30",
