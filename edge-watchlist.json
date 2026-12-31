@@ -2,6 +2,24 @@
   "updated": "2026-12-31",
   "entries": [
     {
+      "counter": "PRG",
+      "code": "7168",
+      "date": "2026-12-31",
+      "score": 35,
+      "edge": 85,
+      "stage": "Confirmation",
+      "status": "CAUTION",
+      "price": "RM0.095 historical daily close",
+      "priceDate": "2026-12-31",
+      "entry": "Daily setup Unconfirmed. No trigger or stop while judicial management and subsidiary board compliance remain unresolved; dated year-end turnover not verified.",
+      "risk": "Subsidiary fell below independent-director minimum, key committee chairs vacant, and parent faces creditor and judicial-management risk. Consolidated cash is not parent-accessible liquidity.",
+      "catalyst": "Following the previously disclosed 23 Dec requisition, three Furniweb directors resigned effective 23 and 30 Dec. EGM validity and board replacements pending.",
+      "breaker": "Failure to restore compliant board, adverse court or creditor outcome, deeper operating losses, or inability to finance parent obligations.",
+      "url": "https://theedgemalaysia.com/node/831635",
+      "tp": "Unconfirmed",
+      "note": "P4 qualitative 9/30 earnings/cash, 9/25 catalyst, 8/20 valuation, 6/15 resilience, 3/10 technical. Nine-month revenue RM148.866m, attributable loss RM9.566m and net operating cash RM2.172m. P/B ~0.98x on September book, not a recovery valuation."
+    },
+    {
       "counter": "HIBISCS",
       "code": "5199",
       "date": "2026-12-31",
