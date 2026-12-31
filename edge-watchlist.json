@@ -2,6 +2,24 @@
   "updated": "2026-12-31",
   "entries": [
     {
+      "counter": "IAB",
+      "code": "0376",
+      "date": "2026-12-31",
+      "score": 62,
+      "edge": 83,
+      "stage": "Validation",
+      "status": "CAUTION",
+      "price": "RM0.845 historical close; RM0.82 indicative intraday 31 Dec at 12:15 MYT",
+      "priceDate": "2026-12-30",
+      "entry": "Daily setup Unconfirmed. Wait for margin/cash conversion evidence and a daily reclaim of the indicative RM0.865 pre-news reference on stronger volume. Failure to regain the RM0.830 prior-session low weakens a rebound. No executable stop established.",
+      "risk": "Water-project margin compression, weaker asset-management mix, cash collection and execution risk. Full filing attachment unavailable for cash and debt verification.",
+      "catalyst": "TA cut FY2027/28/29 earnings estimates by 4.6%/8%/8% after the October results; RM2.5m Air Selangor leakage-control framework scheduled from January 2027 is already known.",
+      "breaker": "Core margins stay depressed despite revenue growth; receivables outpace collections; water-project delays or further forecast cuts.",
+      "url": "https://theedgemalaysia.com/node/831571",
+      "tp": "Unconfirmed",
+      "note": "P3 qualitative: earnings/cash 18/30, catalyst 17/25, valuation 12/20, resilience 11/15, technical 4/10. 18-month results not comparable to 12-month FY. 30 Dec volume 566,900 vs 1.44m four-week average; 31 Dec quote is intraday."
+    },
+    {
       "counter": "CIMB",
       "code": "1023",
       "date": "2026-12-31",
