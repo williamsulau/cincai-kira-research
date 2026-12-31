@@ -2,6 +2,24 @@
   "updated": "2026-12-31",
   "entries": [
     {
+      "counter": "CIMB",
+      "code": "1023",
+      "date": "2026-12-31",
+      "score": 70,
+      "edge": 84,
+      "stage": "Confirmation",
+      "status": "CAUTION",
+      "price": "RM7.75 historical 30 Dec closing price (FT)",
+      "priceDate": "2026-12-30",
+      "entry": "Daily setup Unconfirmed. Providers disagree on the 30 Dec bar; require reconciled OHLCV, evidence that compliance remediation is effective, and a stable post-news trading range before defining a trigger or stop.",
+      "risk": "Singapore AML/CFT control failures; fine paid but independent validation pending. Wider remediation costs and group earnings impact not verified.",
+      "catalyst": "MAS announced S$2.2m composition penalty on CIMB Bank Singapore Branch on 30 Dec for Nov 2019–Mar 2023 lapses. Independent reviewer appointed to validate remedial measures.",
+      "breaker": "Repeat breaches, wider regulatory action or client restrictions, failed independent validation, or materially higher compliance costs.",
+      "url": "https://theedgemalaysia.com/node/831541",
+      "tp": "Unconfirmed",
+      "note": "P2 qualitative: earnings/cash 23/30, catalyst visibility 16/25, valuation 13/20, resilience 13/15, technical 5/10. About 1.21x September 2026 reported book at RM7.75. No verified post-publication setup or earnings revision."
+    },
+    {
       "counter": "MAYBANK",
       "code": "1155",
       "date": "2026-12-31",
