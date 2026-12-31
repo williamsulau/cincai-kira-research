@@ -2,6 +2,24 @@
   "updated": "2026-12-31",
   "entries": [
     {
+      "counter": "HIBISCS",
+      "code": "5199",
+      "date": "2026-12-31",
+      "score": 75,
+      "edge": 90,
+      "stage": "Validation",
+      "status": "WATCH",
+      "price": "RM1.89 historical daily close",
+      "priceDate": "2026-12-30",
+      "entry": "Daily setup Unconfirmed. After deal milestones, watch for a sustained close above the historical RM1.95–1.97 announcement zone on stronger volume. A close below RM1.84 weakens the recent range; no executable stop.",
+      "risk": "Conditional completion, 7.5% CRPS preference, dilution, commodity prices and acquisition execution.",
+      "catalyst": "Full Weekly interview adds management's Brunei exploration bid and investment selection context. RM737.43m subscription and proposed 50:50 JV announced 14 Dec; no new completion or awarded project verified.",
+      "breaker": "Deal/JV stalls, proposed assets fail to add cash flow per share after preference cost and dilution, or production/offtake and cash flow deteriorate.",
+      "url": "https://theedgemalaysia.com/node/830671",
+      "tp": "Unconfirmed",
+      "note": "Online 31 Dec; first print 21–27 Dec. Adds substantive detail beyond teaser /node/830394; retain prior record. Management's production uplift and long-term targets are not new independently verified guidance. P2 qualitative: FA 24/30, catalyst 19/25, valuation 15/20, resilience 12/15, technical 5/10."
+    },
+    {
       "counter": "IAB",
       "code": "0376",
       "date": "2026-12-31",
