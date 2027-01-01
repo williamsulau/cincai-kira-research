@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "entries": [
+    {
+      "counter": "BAT",
+      "code": "4162",
+      "date": "2027-01-01",
+      "score": 49,
+      "edge": 76,
+      "stage": "Confirmation",
+      "status": "WATCH",
+      "price": "RM2.99 (historical pre-publication close)",
+      "priceDate": "2026-12-31",
+      "entry": "Unconfirmed (daily). Reassess after legal volume holds and price-volume follow-through is verified; no validated trigger or stop.",
+      "risk": "Higher retail prices may reduce legal volume or push buyers to illicit alternatives. Nine-month loss RM22.17m; September borrowings RM780.0m versus cash RM91.55m.",
+      "catalyst": "Rothmans and Luckies retail at RM13.50 from 1 Jan 2027 following the revised minimum price. Brand pricing is confirmed; margin and volume impact are not.",
+      "breaker": "Legal volume or market share declines enough to offset pricing; illicit share rises, operating cash reverses or borrowing increases.",
+      "url": "https://theedgemalaysia.com/node/831576",
+      "tp": "Unconfirmed",
+      "note": "P4 49/100 (FA 13, catalyst 15, valuation 9, resilience 8, technical 4), judgmental, not backtested. Dec 31 close RM2.99 versus RM3.00 Dec 24; volume around 0.49m on Dec 31. No post-publication price/volume. About 2.69x September book."
+    },
     {
       "counter": "SKYECHIP",
       "code": "5357",
