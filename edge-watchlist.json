@@ -2,6 +2,24 @@
   "updated": "2027-01-01",
   "entries": [
     {
+      "counter": "SKYECHIP",
+      "code": "5357",
+      "date": "2027-01-01",
+      "score": 58,
+      "edge": 74,
+      "stage": "Validation",
+      "status": "CAUTION",
+      "price": "RM2.18 (historical pre-publication close)",
+      "priceDate": "2026-12-31",
+      "entry": "Unconfirmed (daily); require paid design wins or measurable capacity growth, then sustained price-volume follow-through. No validated entry or stop.",
+      "risk": "CEO reports more enquiries than available staff can take on; no quantified conversion or signed backlog. SiPearl JV remains unfinalised and licence unconfirmed.",
+      "catalyst": "Edge Weekly preview adds management's specific claim that enquiries exceed delivery capacity. Core IP expansion and prospective SiPearl Arm N4 project are already known. No new award or deadline.",
+      "breaker": "Engineering capacity fails to expand, enquiries fail to become funded designs, JV or licence slips further, or cash conversion weakens.",
+      "url": "https://theedgemalaysia.com/node/831675",
+      "tp": "Unconfirmed",
+      "note": "P4 58/100 (FA 21, catalyst 12, valuation 7, resilience 14, technical 4), qualitative not backtested. Public cover preview only; full feature not reviewed. Dec 31 historical close RM2.18, -2.7%, approximately 1.40m shares versus 380,800 Dec 30. No post-publication confirmation. About 6.81x September book."
+    },
+    {
       "counter": "BAT",
       "code": "4162",
       "date": "2027-01-01",
